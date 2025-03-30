@@ -13,6 +13,6 @@ const config = {
 	use: {
 		browserName: "webkit",
 		headless: false, // this remove --headed and doesn't show browser as well.
-	},
+	}, 
 };
 export default config; // It helps us that the config Obj is available in all over the project
